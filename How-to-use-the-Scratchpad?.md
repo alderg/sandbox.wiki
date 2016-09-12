@@ -8,4 +8,4 @@ To reorder or remove entries, click the pencil and use the dialog that appears.
 
 Note that the scratchpad is stored in the local storage of the browser, which means it's contents are deleted if cookies are cleared.
 
-_Tags: scratchpad, library, sidebar_
+_Additional Tags: library, sidebar_
