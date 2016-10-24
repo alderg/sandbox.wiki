@@ -4,7 +4,7 @@ Using draw.io with the Sandbox Wiki. Referencing images.
 
 [[How to use the Scratchpad|How-to-use-the-Scratchpad?]]
 
-![test](images/schema.png)
+![test](wiki/images/schema.png)
 
 Absolute Path:
 [Open as SVG](https://github.com/alderg/sandbox/wiki/images/schema.svg)
