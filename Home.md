@@ -11,13 +11,13 @@ Absolute Path:
 [Open as Template](https://draw.io/?url=https://github.com/alderg/sandbox/wiki/images/schema.png)
 
 Relative SVG image:
-![test](images/schema.svg)
+![test](wiki/images/schema.svg)
 
 Absolute SVG image:
 ![test](https://github.com/alderg/sandbox/wiki/images/schema.svg)
 
 Relative PNG image:
-![test](images/someimage.png)
+![test](wiki/images/someimage.png)
 
 Link to SVG File:
 [[Internal SVG link|images/schema.svg]]
