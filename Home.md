@@ -6,6 +6,8 @@ Using draw.io with the Sandbox Wiki. Referencing images.
 
 ![test](wiki/images/schema.png)
 
+![test](wiki/images/someimage.png)
+
 Absolute Path:
 [Open as SVG](https://github.com/alderg/sandbox/wiki/images/schema.svg) |
 [Open as Template](https://draw.io/?url=https://github.com/alderg/sandbox/wiki/images/schema.png)
