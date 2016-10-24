@@ -17,7 +17,7 @@ Absolute SVG image:
 ![test](https://github.com/alderg/sandbox/wiki/images/schema.svg)
 
 Img tag:
-<img src="https://github.com/alderg/sandbox/wiki/images/schema.svg"/>
+<img src="https://raw.githubusercontent.com/wiki/alderg/sandbox/images/schema.svg"/>
 
 Relative PNG image:
 ![test](wiki/images/someimage.png)
