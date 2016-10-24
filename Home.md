@@ -6,6 +6,8 @@ Using draw.io with the Sandbox Wiki. Referencing images.
 
 ![test](wiki/images/schema.png)
 
+Test
+
 ![test](wiki/images/someimage.png)
 
 Absolute Path:
